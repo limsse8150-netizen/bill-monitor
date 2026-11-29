@@ -1,6 +1,15 @@
 {
- "saved_at": "2026-11-27 08:30",
+ "saved_at": "2026-11-30 08:23",
  "bills": {
+  "PRC_CB43900BDB1149B0A8CD258E9A4AF5": {
+   "bill_no": "2223324",
+   "name": "관광진흥법 일부개정법률안",
+   "committee": "",
+   "cmt_result": "",
+   "law_result": "",
+   "proc_result": "",
+   "proc_dt": ""
+  },
   "PRC_FBD568ABB6594AB99849E62C1F6AE2": {
    "bill_no": "2223175",
    "name": "전통시장 및 상점가 육성을 위한 특별법 일부개정법률안",
