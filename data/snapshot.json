@@ -1,6 +1,42 @@
 {
- "saved_at": "2026-12-08 16:54",
+ "saved_at": "2026-12-09 16:06",
  "bills": {
+  "PRC_2DF197A6C4614B63954A99B871EAEC": {
+   "bill_no": "2223711",
+   "name": "대·중소기업 상생협력 촉진에 관한 법률 일부개정법률안(대안)",
+   "committee": "산업통상자원중소벤처기업위원회",
+   "cmt_result": "대안가결",
+   "law_result": "수정가결",
+   "proc_result": "",
+   "proc_dt": ""
+  },
+  "PRC_504AAACCCDBA4AD69F6EC1AC5C1511": {
+   "bill_no": "2223693",
+   "name": "대규모유통업에서의 거래 공정화에 관한 법률 일부개정법률안(대안)",
+   "committee": "정무위원회",
+   "cmt_result": "대안가결",
+   "law_result": "원안가결",
+   "proc_result": "",
+   "proc_dt": ""
+  },
+  "PRC_024220427DB24B569AE98E2B9FF93D": {
+   "bill_no": "2223686",
+   "name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안(대안)",
+   "committee": "정무위원회",
+   "cmt_result": "대안가결",
+   "law_result": "원안가결",
+   "proc_result": "",
+   "proc_dt": ""
+  },
+  "PRC_5F054C739E2E482BB84B97888F061A": {
+   "bill_no": "2223671",
+   "name": "관광진흥법 일부개정법률안",
+   "committee": "",
+   "cmt_result": "",
+   "law_result": "",
+   "proc_result": "",
+   "proc_dt": ""
+  },
   "PRC_E2N6L0K6J1R0Q0P9O3I1H0G0O7N6L2": {
    "bill_no": "2223450",
    "name": "관광진흥법 일부개정법률안",
@@ -276,7 +312,7 @@
    "name": "전통시장 및 상점가 육성을 위한 특별법 일부개정법률안",
    "committee": "산업통상자원중소벤처기업위원회",
    "cmt_result": "수정가결",
-   "law_result": "",
+   "law_result": "수정가결",
    "proc_result": "",
    "proc_dt": ""
   },
