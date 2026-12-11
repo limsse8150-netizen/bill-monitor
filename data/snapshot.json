@@ -1,6 +1,15 @@
 {
- "saved_at": "2026-12-10 19:45",
+ "saved_at": "2026-12-11 20:47",
  "bills": {
+  "PRC_2BF8E9141A7944708DDFF936702CAD": {
+   "bill_no": "2223830",
+   "name": "전자상거래 등에서의 소비자보호에 관한 법률 일부개정법률안",
+   "committee": "",
+   "cmt_result": "",
+   "law_result": "",
+   "proc_result": "",
+   "proc_dt": ""
+  },
   "PRC_2DF197A6C4614B63954A99B871EAEC": {
    "bill_no": "2223711",
    "name": "대·중소기업 상생협력 촉진에 관한 법률 일부개정법률안(대안)",
