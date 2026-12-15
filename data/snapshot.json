@@ -1,6 +1,15 @@
 {
- "saved_at": "2026-12-14 19:12",
+ "saved_at": "2026-12-16 01:14",
  "bills": {
+  "PRC_CBE40B5E9A7F40658148AEF1866858": {
+   "bill_no": "2223922",
+   "name": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
+   "committee": "",
+   "cmt_result": "",
+   "law_result": "",
+   "proc_result": "",
+   "proc_dt": ""
+  },
   "PRC_2BF8E9141A7944708DDFF936702CAD": {
    "bill_no": "2223830",
    "name": "전자상거래 등에서의 소비자보호에 관한 법률 일부개정법률안",
