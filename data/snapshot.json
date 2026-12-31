@@ -1,10 +1,19 @@
 {
- "saved_at": "2026-12-30 11:59",
+ "saved_at": "2026-12-31 12:01",
  "bills": {
+  "PRC_401D5CA1506041FDA00111AB09F9D4": {
+   "bill_no": "2224583",
+   "name": "농수산물 유통 및 가격안정에 관한 법률 일부개정법률안",
+   "committee": "",
+   "cmt_result": "",
+   "law_result": "",
+   "proc_result": "",
+   "proc_dt": ""
+  },
   "PRC_64028AB1283C444FAA367CBCE57521": {
    "bill_no": "2224488",
    "name": "대·중소기업 상생협력 촉진에 관한 법률 일부개정법률안",
-   "committee": "",
+   "committee": "산업통상자원중소벤처기업위원회",
    "cmt_result": "",
    "law_result": "",
    "proc_result": "",
